@@ -1,7 +1,7 @@
 ---
 title: "Panchan Worm: Honeypot Investigation"
 description: "How six IPs used a weak root password to upload an SSH worm to my honeypot."
-image: /images/preview.png
+image: /images/preview-v2.png
 ---
 [← Back to home](/)
 
