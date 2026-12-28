@@ -6,7 +6,6 @@ image: /images/preview.png
 [← Back to home](/)
 
 # Panchan Worm Investigation
-# Panchan Worm Investigation
 **File:** `94f2e4d8d4436874785cd14e6e6d403507b8750852f7f2040352069a75da4c00`  
 **Location:** `/srv/cowrie/var/lib/cowrie/downloads/`
 
