@@ -2,27 +2,35 @@
 ---
 @import "{{ site.theme }}";
 
-body { background: #f4f6f9; }
+html { color-scheme: dark; }
+body { background: #0b1220; }
 .markdown-body {
   max-width: 960px;
-  background: #fff;
-  border-top: 6px solid #1f3a5f;
+  background: #121c2e;
+  color: #d5deea;
+  border-top: 6px solid #4f8fcf;
   border-radius: 8px;
-  box-shadow: 0 2px 12px rgba(31, 58, 95, 0.12);
   padding: 32px 40px !important;
   line-height: 1.6;
 }
-.markdown-body h1 { color: #1f3a5f; border-bottom: 3px solid #2f5d8a; }
-.markdown-body h2 { color: #1f3a5f; border-bottom: 1px solid #c9d6e4; }
-.markdown-body h3, .markdown-body h4 { color: #2f5d8a; }
-.markdown-body a { color: #2f5d8a; text-decoration: underline; }
-.markdown-body code { overflow-wrap: anywhere; }
-.markdown-body pre { background: #f0f4f8; border-left: 4px solid #2f5d8a; }
-.markdown-body pre code { white-space: pre-wrap; }
+.markdown-body h1 { color: #fff; border-bottom: 3px solid #4f8fcf; }
+.markdown-body h2 { color: #fff; border-bottom: 1px solid #2c3d57; }
+.markdown-body h3, .markdown-body h4 { color: #8fc1f3; }
+.markdown-body a { color: #7ab8f5; text-decoration: underline; }
+.markdown-body hr { background: #2c3d57; }
+.markdown-body code { background: #1e2c44; color: #e3ebf5; overflow-wrap: anywhere; }
+.markdown-body pre, .markdown-body .highlight pre { background: #0b1424; border-left: 4px solid #4f8fcf; }
+.markdown-body pre code { background: transparent; white-space: pre-wrap; }
+.markdown-body .highlight, .markdown-body .highlight span { background: transparent; color: #e3ebf5; }
+.markdown-body .highlight .c { color: #93a4ba; }
+.markdown-body .highlight .nb { color: #7ab8f5; }
+.markdown-body .highlight .s1, .markdown-body .highlight .s2 { color: #a5d6a7; }
 .markdown-body table th { background: #1f3a5f; color: #fff; }
-.markdown-body table tr:nth-child(2n) { background: #f4f7fa; }
-.markdown-body img { border: 1px solid #c9d6e4; border-radius: 6px; }
-.markdown-body blockquote { border-left-color: #2f5d8a; color: #44546a; }
+.markdown-body table tr { background: #121c2e; border-color: #2c3d57; }
+.markdown-body table tr:nth-child(2n) { background: #17243a; }
+.markdown-body table th, .markdown-body table td { border-color: #2c3d57; }
+.markdown-body img { background: transparent; border: 1px solid #2c3d57; border-radius: 6px; }
+.markdown-body blockquote { border-left-color: #4f8fcf; color: #a9b8cb; }
 @media (max-width: 600px) {
   .markdown-body { padding: 20px 16px !important; }
 }
